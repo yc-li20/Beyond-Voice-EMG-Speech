@@ -1,6 +1,6 @@
 # Beyond Voice
 
-Baseline code for *Beyond Voice: An sEMG and Audio-Visual Corpus of Emotional and Command Speech Across Phonation Modes*.
+Baseline code for ***Beyond Voice: An sEMG and Audio-Visual Corpus of Emotional and Command Speech Across Phonation Modes***.
 
 The corpus contains 15-channel surface electromyography (sEMG), audio and lip video from ten speakers (five Mandarin, five English) producing emotional sentences and voice commands in normal, whispered and silent speech.
 
@@ -44,12 +44,7 @@ Paths, label definitions and the sEMG reader are in `common.py`. Every script ac
 ## Citation
 
 ```bibtex
-@article{li2026beyondvoice,
-  title   = {Beyond Voice: An sEMG and Audio-Visual Corpus of Emotional and Command Speech Across Phonation Modes},
-  author  = {Li, Yuanchao and others},
-  journal = {IEEE Transactions on Affective Computing},
-  year    = {2026}
-}
+
 ```
 
 ## License
